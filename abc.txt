@@ -1,0 +1,17 @@
+NGC API KEY
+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
+
+RUN DOCKER CONTAINER
+sudo docker run -it --privileged --net=host \
+    --runtime=nvidia \
+    -v /dev/:/dev/ \
+    -v ${WORKSPACE}:/home/nvidia/ \
+    nvcr.io/drive/driveos-sdk/drive-agx-linux-nsr-aarch64-sdk-build-x86:7.0.3.0-0010
+
+
+
+
+
+sudo docker run -it --privileged --net=host -v /drive_flashing:/drive_flashing \
+-v /dev/:/dev/ -v ${WORKSPACE}:/home/nvidia/ \
+nvcr.io/drive/driveos-sdk/drive-agx-linux-nsr-aarch64-sdk-build-x86:7.0.3.0-0010
